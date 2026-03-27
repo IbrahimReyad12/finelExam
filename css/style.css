@@ -1,0 +1,372 @@
+/* ====================== Start Variables ====================== */
+:root {
+  --main-color: #01d7fe;
+  --Secondary-color: #6b7280;
+  --Accent-color: #007bff;
+  --Background-color: #eef1f6;
+  --white-color: #ffffff;
+  --theme-color: #23282d;
+}
+
+/* ====================== Base ====================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  padding-left: 5%;
+  padding-right: 5%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ====================== Header ====================== */
+.header {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  background-color: transparent;
+  width: 100%;
+}
+.navegation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+.navegation .logo a {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.navegation .menu {
+  display: flex;
+}
+
+.navegation .menu li {
+  margin-right: 45px;
+}
+
+.navegation .menu li a {
+  color: var(--white-color);
+  transition: 0.3s;
+  font-weight: 400;
+}
+
+.navegation .menu li a:hover {
+  color: var(--main-color);
+}
+/* ====================== LANDING PAGE ====================== */
+/* Start hero */
+.hero {
+  position: relative;
+  background-image: url(../images/landing.jpg);
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.hero .hero-info {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background-attachment: fixed;
+  max-width: 600px;
+}
+
+.hero .hero-info h1 {
+  font-size: 62px;
+  font-weight: 800;
+  margin: 0;
+  color: var(--white-color);
+}
+
+.hero .hero-info p {
+  color: var(--white-color);
+  margin-top: 25px;
+  font-size: 21px;
+  opacity: 0.7;
+}
+
+.btn-style {
+  margin-top: 50px;
+}
+
+.btn-style .btn-color {
+  margin-right: 20px;
+  font-size: 18px;
+  color: #000000;
+  background-color: var(--main-color);
+  padding: 10px 40px;
+  border-radius: 25px;
+  border: 1px solid var(--main-color);
+  transition: 0.3s;
+}
+
+.btn-style .btn-color:hover {
+  color: var(--white-color);
+  background-color: transparent;
+  border: 1px solid var(--white-color);
+}
+
+.btn-style .btn-tran {
+  margin-right: 20px;
+  font-size: 18px;
+  color: var(--white-color);
+  background-color: transparent;
+  padding: 10px 40px;
+  border-radius: 25px;
+  border: 1px solid var(--white-color);
+  transition: 0.3s;
+}
+
+.btn-style .btn-tran:hover {
+  color: var(--main-color);
+  background-color: transparent;
+  border: 1px solid var(--main-color);
+}
+
+/* End hero */
+
+/* Start Services */
+.services {
+  padding: 90px 0;
+}
+.services-cord {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+.services-cord .cord {
+  overflow: hidden;
+  border: 1px solid #6b728032;
+  border-radius: 25px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.2);
+}
+.img-cord {
+  overflow: hidden;
+}
+.services-cord .cord img {
+  object-fit: cover;
+  max-width: 100%;
+  height: 100%;
+}
+.services-cord .cord .info-cord {
+  padding: 25px 20px;
+}
+.services-cord .cord .info-cord h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.services-cord .cord .info-cord p {
+  margin-bottom: 25px;
+  font-size: 14px;
+  color: #000000;
+  opacity: 0.4;
+  font-weight: 500;
+}
+
+.services-cord .cord .info-cord .btn-cord a {
+  border: 1px solid var(--Accent-color);
+  padding: 8px 13px;
+  border-radius: 25px;
+  color: var(--Accent-color);
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.services-cord .cord .info-cord .btn-cord a:hover {
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+}
+/* End Services */
+
+/* Start Contact */
+.contact {
+  padding: 90px 0;
+  background: var(--Background-color);
+}
+
+.contact-box {
+  display: flex;
+  box-shadow: 0 10px 26px rgba(183, 182, 182, 0.2);
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.contact-box .contact-info {
+  width: 40%;
+  background-color: var(--Accent-color);
+  padding: 50px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.contact-box .contact-info h3 {
+  color: var(--white-color);
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.contact-box .contact-info p {
+  color: var(--white-color);
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.contact-box .contact-info .cont-location {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.contact-box .contact-info .cont-location a {
+  margin-bottom: 20px;
+  color: var(--white-color);
+  transition: 0.3s;
+  font-size: 18px;
+}
+.contact-box .contact-info .cont-location a:hover {
+  margin-bottom: 20px;
+  color: var(--main-color);
+}
+
+.contact-box .contact-info .cont-location a .contact-icon {
+  margin-right: 15px;
+}
+
+.contact-message {
+  width: 60%;
+  padding: 50px;
+  background: var(--white-color);
+  display: flex;
+  flex-direction: column;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.contact-message h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #111;
+}
+
+.contact-message form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-message form input,
+.contact-message form textarea {
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #d6d7d9;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+  max-width: 100%;
+}
+.contact-message form input:focus,
+.contact-message form textarea:focus {
+  border-color: var(--Accent-color);
+}
+.contact-message form button {
+  background: var(--Accent-color);
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 165px;
+}
+.contact-message form button:hover {
+  background: var(--main-color);
+}
+/* End Contact */
+
+/* ====================== FOOTER ====================== */
+
+.column-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 40px;
+  padding: 90px 0 15px;
+}
+
+.column-footer .col h4{
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.column-footer .col p {
+  color: var(--Secondary-color);
+  font-size: 14px;
+}
+.column-footer .col ul li {
+  margin-bottom: 15px;
+}
+.column-footer .col ul li a {
+  color: var(--Secondary-color);
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.column-footer .col ul li a:hover {
+  color: var(--main-color);
+}
+.icon-media {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.icon-media li {
+  margin-right: 35px;
+}
+.icon-media li a {
+  font-size: 20px;
+}
+
+hr {
+  border: 1px solid var(--Background-color);
+  outline: none;
+}
+
+.copyright {
+  padding: 30px;
+  color: var(--Secondary-color);
+}
